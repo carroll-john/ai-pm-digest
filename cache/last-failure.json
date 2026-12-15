@@ -1,9 +1,0 @@
-{
-  "kind": "RESEND_FORBIDDEN",
-  "subject_tag": "RESEND",
-  "stage": "Resend send",
-  "summary": "Resend denied the send (403).",
-  "hint": "Most often the FROM_EMAIL domain isn't verified. Check https://resend.com/domains and update FROM_EMAIL if needed, then re-dispatch.",
-  "detail": "HTTP 403: {\"message\":\"The carroll.consulting domain is not verified. Please, add and verify your domain on https://resend.com/domains\",\"name\":\"validation_error\",\"statusCode\":403}",
-  "occurred_at": "2026-12-15T15:59:01.535Z"
-}
