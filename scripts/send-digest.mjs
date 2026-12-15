@@ -4,6 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { render } from "../email/template.mjs";
 import { redactFailureRecord, redactPii } from "./redact-pii.mjs";
+import { preflightSender } from "./sender-preflight.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROMPTS_DIR = path.resolve(__dirname, "../prompts");
@@ -471,6 +472,16 @@ function loadJson(p, label) {
 }
 
 fs.mkdirSync(CACHE_DIR, { recursive: true });
+
+// Validate the sender before spending anything on Stage 1 / Stage 2. The Resend
+// call is the last step of this script, so without this a broken sender burns a
+// full research + write cycle first. Skipped for --dry-run and --preview, which
+// exit before sending and so need no Resend credentials at all (CI relies on
+// that: it runs both against the bundled fixture with no secrets).
+if (!dryRun && !preview) {
+  const senderFailure = await preflightSender();
+  if (senderFailure) recordFailure(senderFailure);
+}
 
 let digest;
 

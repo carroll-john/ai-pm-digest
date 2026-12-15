@@ -34,6 +34,7 @@ jobs:
           node --check scripts/send-digest.mjs
           node --check scripts/notify-failure.mjs
           node --check scripts/redact-pii.mjs
+          node --check scripts/sender-preflight.mjs
           node --check email/template.mjs
 
       - name: YAML lint workflows
