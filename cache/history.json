@@ -35,5 +35,39 @@
       "https://www.firecrawl.dev/blog/best-mcp-servers-for-developers",
       "https://antevo.ch/mcp/best-servers"
     ]
+  },
+  {
+    "shipped_at": "2026-12-16T09:46:01.673Z",
+    "date_label": "Wed 16 Dec",
+    "headline": "Anthropic ships two-way voice to Claude Code — describe what you want, hear Claude narrate back",
+    "urls": [
+      "https://www.tokenpost.com/news/technology/76140",
+      "https://cellcog.ai/blog/claude-code-voice-calls-broadcast-mode"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-16T09:46:01.673Z",
+    "date_label": "Wed 16 Dec",
+    "headline": "Anthropic Economic Index, December 2026: AI is lifting US productivity, but far below the optimistic ceiling",
+    "urls": [
+      "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "https://www.vibeleaderboard.ai/articles/anthropic-economic-index-december-2026"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-16T09:46:01.673Z",
+    "date_label": "Wed 16 Dec",
+    "headline": "Claire Vo on 'How I AI': GPT-6.3 Astra ran 70 subagents overnight and deleted 250,000 lines of code — she still reviewed every diff",
+    "urls": [
+      "https://www.chatprd.ai/how-i-ai/gpt-6-3-astra-won-me-back-but-i-m-still-reviewing-the-diff"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-16T09:46:01.673Z",
+    "date_label": "Wed 16 Dec",
+    "headline": "Supermetrics 2027 Report: 78% of teams say AI outputs create extra work, and 58% skip validating AI budget decisions against real sales data",
+    "urls": [
+      "https://globenewswire.com/news-release/2026/12/16/3422377/0/en/supermetrics-2027-marketing-data-report-reveals-how-ai-is-reshaping-marketing-spend-creativity-and-workplace-productivity.html"
+    ]
   }
 ]
