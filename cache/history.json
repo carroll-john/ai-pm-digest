@@ -69,5 +69,50 @@
     "urls": [
       "https://globenewswire.com/news-release/2026/12/16/3422377/0/en/supermetrics-2027-marketing-data-report-reveals-how-ai-is-reshaping-marketing-spend-creativity-and-workplace-productivity.html"
     ]
+  },
+  {
+    "shipped_at": "2026-12-17T02:08:53.958Z",
+    "date_label": "Thu 17 Dec",
+    "headline": "Replit acquires Cline for ~$110M: on-premises coding agent joins cloud platform",
+    "urls": [
+      "https://dev.to/paullovelace/replit-bought-cline-credits-end-january-15-the-code-stays-open-source-4o85",
+      "https://www.beri.net/article/replit-acquires-cline-credits-clinepass-teams-end-january-15-2027-apache-2-0-extension-byo-provider-migration-checklist"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-17T02:08:53.958Z",
+    "date_label": "Thu 17 Dec",
+    "headline": "Google DeepMind ships Gemini Titanium: gated cybersecurity model finds 100+ zero-days in 48 hours",
+    "urls": [
+      "https://aiweekly.co/alerts/google-debuts-gemini-titanium-cyber-model-on-fairwind-beacon",
+      "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-17T02:08:53.958Z",
+    "date_label": "Thu 17 Dec",
+    "headline": "Anthropic opens Model Hardware Standard to Arm and AWS: MCP is coming to robot fleets",
+    "urls": [
+      "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-17T02:08:53.958Z",
+    "date_label": "Thu 17 Dec",
+    "headline": "Claude for Microsoft 365 adds tracked-changes redlining and parallel PowerPoint slide building",
+    "urls": [
+      "https://claude.com/changelog",
+      "https://theindependentai.com/news/2026-12-17/claude-microsoft-365-word-redlining"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-17T02:08:53.958Z",
+    "date_label": "Thu 17 Dec",
+    "headline": "Meta launches Muse Video 2 and Muse Image 2: 30-second multi-scene clips with synced audio at $0.08 per second",
+    "urls": [
+      "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "https://particle.news/story/meta-releases-muse-video-2-and-muse-image-2-with-low-prices-and-tight-limits"
+    ]
   }
 ]
