@@ -114,5 +114,41 @@
       "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
       "https://particle.news/story/meta-releases-muse-video-2-and-muse-image-2-with-low-prices-and-tight-limits"
     ]
+  },
+  {
+    "shipped_at": "2026-12-18T01:19:27.997Z",
+    "date_label": "Fri 18 Dec",
+    "headline": "Anthropic ships Claude Conjectures: multi-agent biology discovery backed by $100M in grants",
+    "urls": [
+      "https://www.anthropic.com/conjectures",
+      "https://stockanalysis.com/news/anthropic-claude-conjectures-biology-grants"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-18T01:19:27.997Z",
+    "date_label": "Fri 18 Dec",
+    "headline": "Pocket hits 600k devices and $200M ARR, bets its next move on a work automation agent",
+    "urls": [
+      "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+      "https://emergent.sh/news/pocket-sold-600000-ai-note-taking-devices"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-18T01:19:27.997Z",
+    "date_label": "Fri 18 Dec",
+    "headline": "Amazon SageMaker AI Optimizer: one agent takes a plain-language task to a deployed, monitored model",
+    "urls": [
+      "https://technewsreel.com/artificial-intelligence/aws-debuts-sagemaker-ai-optimizer-to-automate-model-production",
+      "https://explainx.ai/blog/sagemaker-ai-optimizer-fine-tune-gemma-4-e4b-banking77-0-68-to-0-934-agent-two-days-no-code-december-2026"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-18T01:19:27.997Z",
+    "date_label": "Fri 18 Dec",
+    "headline": "GitHub Copilot Fusion GA: users pick effort level, the agent picks the models",
+    "urls": [
+      "https://wpnews.pro/news/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot",
+      "https://howtodoinjava.com/ai/github-copilot-fusion"
+    ]
   }
 ]
