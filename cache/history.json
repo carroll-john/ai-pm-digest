@@ -150,5 +150,42 @@
       "https://wpnews.pro/news/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot",
       "https://howtodoinjava.com/ai/github-copilot-fusion"
     ]
+  },
+  {
+    "shipped_at": "2026-12-19T01:06:21.388Z",
+    "date_label": "Sat 19 Dec",
+    "headline": "OpenAI ships GPT-Live-1.2 with real-time video and voice simultaneously",
+    "urls": [
+      "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+      "https://chuckyscarnage.tech.blog/2026/12/19/introducing-gpt-live-1-2-with-full-duplex-video"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-19T01:06:21.388Z",
+    "date_label": "Sat 19 Dec",
+    "headline": "Google replaces Gemini 4 Hydrogen with Helium — five weeks after launch",
+    "urls": [
+      "https://9to5google.com/2026/12/18/gemini-helium",
+      "https://www.androidauthority.com/google-introduces-gemini-helium-3748410",
+      "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-19T01:06:21.388Z",
+    "date_label": "Sat 19 Dec",
+    "headline": "n8n adds guardrails and human-approval controls for AI agents in production",
+    "urls": [
+      "https://www.unite.ai/n8n-adds-preview-guardrails-and-approval-controls-for-ai-agents",
+      "https://community.n8n.io/t/guardrails-for-n8n-agents-block-redact-or-approve-what-your-agent-does/337883"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-19T01:06:21.388Z",
+    "date_label": "Sat 19 Dec",
+    "headline": "AWS brings Z.ai's GLM 5.4 to Bedrock with zero-access data residency guarantees",
+    "urls": [
+      "https://newsforagent.com/news/2026-12-19/zai-glm-5-4-amazon-bedrock",
+      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4"
+    ]
   }
 ]
