@@ -1,0 +1,57 @@
+[
+  {
+    "headline_draft": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with 3D modeling and unchanged pricing",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21 at the same prices as previous versions: Opus at $4/$20 per million input/output tokens and Sonnet at $2/$10. The headline feature is Claude 3D Builds, a new artifact type that lets users design physical objects by describing them, uploading photos or sketches, or importing CAD files. Users can refine designs through chat, run simulations and stress tests, and export for 3D printing or CAD software. Both models improve on spatial reasoning and vision tasks; Sonnet 5.6 becomes the default for free users. The 3D Builds beta is available to Pro, Max, and Ultra subscribers.",
+    "why_pm": "PMs building hardware, manufacturing, or design-heavy products can now use Claude to rapidly prototype physical objects and validate designs without CAD expertise. For PM teams, this model refresh at no price increase signals Anthropic's confidence in keeping costs predictable while expanding capability—a key buying signal when evaluating LLM costs for 2027.",
+    "key_facts": [
+      "Claude Opus 5.6 and Sonnet 5.6 launched December 21, 2026",
+      "Pricing unchanged: Opus $4/$20 per million tokens, Sonnet $2/$10",
+      "New Claude 3D Builds artifact type for designing physical objects",
+      "Users can upload CAD files, photos, or sketches; refine via chat; run simulations",
+      "Export to STL, 3MF, STEP formats for 3D printing or further CAD work",
+      "Sonnet 5.6 now default model for free Claude plan",
+      "Both models show 'substantial improvement' in spatial reasoning and vision tasks",
+      "Beta available to Claude Pro, Max, Ultra subscribers"
+    ],
+    "quotes": [
+      "This is an early look at how Claude can help you engineer physical things.",
+      "Opus 5.6 is a substantial improvement that's more conscientious, more intelligent, and better at tasks involving vision and spatial awareness."
+    ],
+    "sources": [
+      {
+        "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+        "label": "MacRumors — Anthropic's New Claude Models Can Design 3D Objects",
+        "published_date": "2026-12-21"
+      },
+      {
+        "url": "https://thenewstack.io/claude-3d-builds-cad/",
+        "label": "The New Stack — Claude can now design 3D objects and simulate how they work",
+        "published_date": "2026-12-21"
+      },
+      {
+        "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-22-2026-claude-56-ships-at-the-same-price-openai-pauses-rogue-agents-3okn",
+        "label": "DEV Community — AI Daily Digest December 22, 2026",
+        "published_date": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "headline_draft": "Google releases Gemini Live 1 and Live Duplex with voice-first interaction",
+    "summary": "Google announced Gemini Live 1 and Gemini Live Duplex 1 on December 21, 2026, expanding voice-first capabilities for Gemini. Both are accessible through Google AI Studio and the Live Interactions API. Gemini Live Duplex enables more natural, turn-taking conversations with voice input and output, allowing users to have more fluid, real-time interactions with the model. The models extend Google's voice and conversational AI strategy, building on earlier announcements of voice and Duplex capabilities in Gemini's product line.",
+    "why_pm": "Voice agents and natural conversation interfaces are becoming table-stakes for consumer-facing AI products. This launch signals Google's commitment to voice-first interaction as a primary interface, not a secondary feature. For PMs building voice products or conversational agents, this is a signal that multi-turn voice interactions with real-time responsiveness are now expected.",
+    "key_facts": [
+      "Gemini Live 1 and Gemini Live Duplex 1 released December 21, 2026",
+      "Available through Google AI Studio and Live Interactions API",
+      "Live Duplex enables turn-taking voice conversations",
+      "Natural real-time interaction with voice input and output"
+    ],
+    "quotes": [],
+    "sources": [
+      {
+        "url": "https://samonai.substack.com/p/ai-brief-december-21-2026",
+        "label": "Sam on AI — AI Brief December 21, 2026",
+        "published_date": "2026-12-21"
+      }
+    ]
+  }
+]
