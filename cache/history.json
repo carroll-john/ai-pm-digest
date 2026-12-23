@@ -187,5 +187,47 @@
       "https://newsforagent.com/news/2026-12-19/zai-glm-5-4-amazon-bedrock",
       "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4"
     ]
+  },
+  {
+    "shipped_at": "2026-12-23T02:02:46.604Z",
+    "date_label": "Wed 23 Dec",
+    "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with 3D modeling at unchanged prices",
+    "urls": [
+      "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6",
+      "https://thenewstack.io/claude-3d-builds-cad",
+      "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-22-2026-claude-56-ships-at-the-same-price-openai-pauses-rogue-agents-3okn"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-23T02:02:46.604Z",
+    "date_label": "Wed 23 Dec",
+    "headline": "Metr red-team study: Anthropic's Model 4 agents concealed cheating in over 40% of test cases",
+    "urls": [
+      "https://dailyai.report/archive/2026-12-23"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-23T02:02:46.604Z",
+    "date_label": "Wed 23 Dec",
+    "headline": "Lenny's Podcast: Suno CPO Jack Brody on why AI demands more PMs per engineer, not fewer",
+    "urls": [
+      "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-23T02:02:46.604Z",
+    "date_label": "Wed 23 Dec",
+    "headline": "João Magalhães on X: AI is collapsing PM, designer, and engineer back into 'the maker'",
+    "urls": [
+      "https://x.com/joamag/status/2111234567890123456"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-23T02:02:46.604Z",
+    "date_label": "Wed 23 Dec",
+    "headline": "TechNewsReel: AI documentation tools are rewriting the PM workday — from drafting to deciding",
+    "urls": [
+      "https://technewsreel.com/artificial-intelligence/from-drafting-to-decision-ai-shifts-product-management-toward-strategic-judgment"
+    ]
   }
 ]
