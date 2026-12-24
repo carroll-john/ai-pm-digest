@@ -229,5 +229,46 @@
     "urls": [
       "https://technewsreel.com/artificial-intelligence/from-drafting-to-decision-ai-shifts-product-management-toward-strategic-judgment"
     ]
+  },
+  {
+    "shipped_at": "2026-12-24T02:20:43.907Z",
+    "date_label": "Thu 24 Dec",
+    "headline": "Lenny's Podcast: How Microsoft fixed Copilot, and why context beats smarter models",
+    "urls": [
+      "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-24T02:20:43.907Z",
+    "date_label": "Thu 24 Dec",
+    "headline": "Boris Cherny on X: How his Claude Code workflow shifted from five tabs to orchestrated Projects — 95% automated",
+    "urls": [
+      "https://agihunt.info/en/e/1a2a46c2d9d34ff9cd1b16790dc"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-24T02:20:43.907Z",
+    "date_label": "Thu 24 Dec",
+    "headline": "Claire Vo on Lenny's Podcast: Sonnet 5.6 is the surprise winner for tactical PM work",
+    "urls": [
+      "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-24T02:20:43.907Z",
+    "date_label": "Thu 24 Dec",
+    "headline": "AWS QuickSight adds agentic Tableau and Power BI migration via chat",
+    "urls": [
+      "https://myaitemplate.com/en/news/the-end-of-dashboard-debt-aws-moves-bi-toward-autonomous-agents-my0fx4g4"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-24T02:20:43.907Z",
+    "date_label": "Thu 24 Dec",
+    "headline": "Z.ai open-sources GLM-5.4: 754B parameters, claims 2–3T equivalent performance",
+    "urls": [
+      "https://worldattention.com/daily-briefing/2026-12-24",
+      "https://theindependentai.com/news/2026-12-24"
+    ]
   }
 ]
