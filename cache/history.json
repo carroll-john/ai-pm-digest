@@ -270,5 +270,42 @@
       "https://worldattention.com/daily-briefing/2026-12-24",
       "https://theindependentai.com/news/2026-12-24"
     ]
+  },
+  {
+    "shipped_at": "2026-12-26T02:08:14.347Z",
+    "date_label": "Sat 26 Dec",
+    "headline": "Claude Duet exits preview and opens to 153 countries",
+    "urls": [
+      "https://dev.to/paullovelace/claude-duet-is-out-of-preview-a-proactive-agent-on-pro-max-ultra-and-team-3c1k",
+      "https://momenticmarketing.com/ai-updates/claude-duet-2026-12",
+      "https://cheq.ai/blog/ai-agent-traffic-report-q4-2026"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-26T02:08:14.347Z",
+    "date_label": "Sat 26 Dec",
+    "headline": "Product context is now the bottleneck, not engineering — the PM's new infrastructure problem",
+    "urls": [
+      "https://withstoa.com/blog/ai-agents-workflow",
+      "https://www.nexastack.io/blog/agentic-workflows"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-26T02:08:14.347Z",
+    "date_label": "Sat 26 Dec",
+    "headline": "Anthropic ships 10+ Claude Enterprise features in December: auto model routing, encryption keys, usage tagging",
+    "urls": [
+      "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+      "https://releasebot.io/updates/anthropic/claude-developer-platform",
+      "https://www.digitaltrainingjet.com/post/claude-enterprise-it-planning-model-retirements-security"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-26T02:08:14.347Z",
+    "date_label": "Sat 26 Dec",
+    "headline": "December 2026 model roundup: GPT-6.3 Astra, Claude Opus 5.6, Gemini Neon, and four voice interfaces",
+    "urls": [
+      "https://aimaker.substack.com/p/whats-new-in-ai-astra-opus-duet"
+    ]
   }
 ]
