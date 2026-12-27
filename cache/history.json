@@ -307,5 +307,30 @@
     "urls": [
       "https://aimaker.substack.com/p/whats-new-in-ai-astra-opus-duet"
     ]
+  },
+  {
+    "shipped_at": "2026-12-27T01:18:36.087Z",
+    "date_label": "Sun 27 Dec",
+    "headline": "Perplexity adds Claude Opus 5.6 and Sonnet 5.6 — better performance, same price",
+    "urls": [
+      "https://alphasignal.ai/news/perplexity-deploys-claude-opus-5-6-and-cuts-hallucinations-by-19-points",
+      "https://www.aiproductivityinsights.com/news/2026-12-26-weekly"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-27T01:18:36.087Z",
+    "date_label": "Sun 27 Dec",
+    "headline": "Adobe: AI shopping traffic up 71% year-over-year — your product data is now an AI input",
+    "urls": [
+      "https://smallbiztrends.com/ai-shopping-traffic-surges-forcing-brands-to-rethink-product-discovery"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-27T01:18:36.087Z",
+    "date_label": "Sun 27 Dec",
+    "headline": "ProductMap: a four-level framework for PM automation, from saved prompts to multi-agent systems",
+    "urls": [
+      "https://www.productmap.io/blog/ai-workflow-for-product-managers"
+    ]
   }
 ]
