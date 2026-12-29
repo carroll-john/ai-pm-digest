@@ -332,5 +332,39 @@
     "urls": [
       "https://www.productmap.io/blog/ai-workflow-for-product-managers"
     ]
+  },
+  {
+    "shipped_at": "2026-12-29T04:10:45.605Z",
+    "date_label": "Tue 29 Dec",
+    "headline": "Microsoft: AI agents built Windows 11 Photos Gallery, now on 300M+ PCs by default",
+    "urls": [
+      "https://www.digitaltrends.com/computing/microsoft-ai-agents-coding-onedrive-sharepoint-windows-11",
+      "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint",
+      "https://emergent.sh/news/microsoft-ai-agents-built-windows-11-photos-gallery"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-29T04:10:45.605Z",
+    "date_label": "Tue 29 Dec",
+    "headline": "Marily: Seven verifiable PM predictions for 2027, including models that outforecast teams and job posts naming PMs as AI accountability signers",
+    "urls": [
+      "https://marily.substack.com/p/my-predictions-for-product-management"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-29T04:10:45.605Z",
+    "date_label": "Tue 29 Dec",
+    "headline": "WSJ: AI is collapsing junior programmer hiring while senior and PM roles hold",
+    "urls": [
+      "https://www.pymnts.com/news/artificial-intelligence/2026/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-managers"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-29T04:10:45.605Z",
+    "date_label": "Tue 29 Dec",
+    "headline": "CLAi launches task-first agentic workflows across 12 industries — a scoping model worth stealing",
+    "urls": [
+      "https://aiagentstore.ai/ai-agent-news/topic/customer-service/2026-12-29/detailed"
+    ]
   }
 ]
