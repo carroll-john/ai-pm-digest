@@ -1,42 +1,5 @@
 [
   {
-    "shipped_at": "2026-12-15T19:58:29.874Z",
-    "date_label": "Wed 16 Dec",
-    "headline": "OpenAI ships GPT-6.3 Astra with Persistent Mode for 24-hour unsupervised agent tasks",
-    "urls": [
-      "https://datanorth.ai/news/gpt-6-3-astra-persistent-mode",
-      "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
-      "https://chiri.ai/blog/gpt-6-3-astra-persistent-mode-production-controls"
-    ]
-  },
-  {
-    "shipped_at": "2026-12-15T19:58:29.875Z",
-    "date_label": "Wed 16 Dec",
-    "headline": "Google launches Gemini agent on iOS with background task execution and business calling",
-    "urls": [
-      "https://www.macrumors.com/2026/12/14/gemini-ios-agent",
-      "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app"
-    ]
-  },
-  {
-    "shipped_at": "2026-12-15T19:58:29.875Z",
-    "date_label": "Wed 16 Dec",
-    "headline": "Google's Gemini Work Agent rolls out globally with AI 'Minis' and cross-platform model choice",
-    "urls": [
-      "https://www.therundown.ai/news/google-gemini-work-agent-minis-workspace-expansion",
-      "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app"
-    ]
-  },
-  {
-    "shipped_at": "2026-12-15T19:58:29.875Z",
-    "date_label": "Wed 16 Dec",
-    "headline": "MCP ecosystem hits 1,250 connectors; Linear, Figma, Notion, and Stripe all official",
-    "urls": [
-      "https://www.firecrawl.dev/blog/best-mcp-servers-for-developers",
-      "https://antevo.ch/mcp/best-servers"
-    ]
-  },
-  {
     "shipped_at": "2026-12-16T09:46:01.673Z",
     "date_label": "Wed 16 Dec",
     "headline": "Anthropic ships two-way voice to Claude Code — describe what you want, hear Claude narrate back",
@@ -365,6 +328,38 @@
     "headline": "CLAi launches task-first agentic workflows across 12 industries — a scoping model worth stealing",
     "urls": [
       "https://aiagentstore.ai/ai-agent-news/topic/customer-service/2026-12-29/detailed"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-30T02:33:23.970Z",
+    "date_label": "Wed 30 Dec",
+    "headline": "Amy Mitchell on Substack: 2026 PM trends — influence flows from synthesis, not org charts",
+    "urls": [
+      "https://amycmitchell.substack.com/p/product-management-trends"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-30T02:33:23.970Z",
+    "date_label": "Wed 30 Dec",
+    "headline": "AWS Machine Learning Blog: The Reuse Layer — preserving AI engineering assets when teams rotate",
+    "urls": [
+      "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-30T02:33:23.970Z",
+    "date_label": "Wed 30 Dec",
+    "headline": "Made-in-China replaces its search bar with conversational AI — a clean example of the right integration pattern",
+    "urls": [
+      "https://trendhunter.com/trends/ai-product-sourcing"
+    ]
+  },
+  {
+    "shipped_at": "2026-12-30T02:33:23.970Z",
+    "date_label": "Wed 30 Dec",
+    "headline": "Google AI Studio opens free deployment from Antigravity, Codex, Claude Code, and OpenCode",
+    "urls": [
+      "https://theindependentai.com/news/2026-12-30"
     ]
   }
 ]
