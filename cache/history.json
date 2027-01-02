@@ -1,42 +1,5 @@
 [
   {
-    "shipped_at": "2026-12-19T01:06:21.388Z",
-    "date_label": "Sat 19 Dec",
-    "headline": "OpenAI ships GPT-Live-1.2 with real-time video and voice simultaneously",
-    "urls": [
-      "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
-      "https://chuckyscarnage.tech.blog/2026/12/19/introducing-gpt-live-1-2-with-full-duplex-video"
-    ]
-  },
-  {
-    "shipped_at": "2026-12-19T01:06:21.388Z",
-    "date_label": "Sat 19 Dec",
-    "headline": "Google replaces Gemini 4 Hydrogen with Helium — five weeks after launch",
-    "urls": [
-      "https://9to5google.com/2026/12/18/gemini-helium",
-      "https://www.androidauthority.com/google-introduces-gemini-helium-3748410",
-      "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
-    ]
-  },
-  {
-    "shipped_at": "2026-12-19T01:06:21.388Z",
-    "date_label": "Sat 19 Dec",
-    "headline": "n8n adds guardrails and human-approval controls for AI agents in production",
-    "urls": [
-      "https://www.unite.ai/n8n-adds-preview-guardrails-and-approval-controls-for-ai-agents",
-      "https://community.n8n.io/t/guardrails-for-n8n-agents-block-redact-or-approve-what-your-agent-does/337883"
-    ]
-  },
-  {
-    "shipped_at": "2026-12-19T01:06:21.388Z",
-    "date_label": "Sat 19 Dec",
-    "headline": "AWS brings Z.ai's GLM 5.4 to Bedrock with zero-access data residency guarantees",
-    "urls": [
-      "https://newsforagent.com/news/2026-12-19/zai-glm-5-4-amazon-bedrock",
-      "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4"
-    ]
-  },
-  {
     "shipped_at": "2026-12-23T02:02:46.604Z",
     "date_label": "Wed 23 Dec",
     "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with 3D modeling at unchanged prices",
@@ -272,6 +235,31 @@
       "https://github.com/HuggerHustle/ai-radar/issues/621",
       "https://chatgate.ai/post/roque",
       "https://startupcorners.com/digest/product-digest-2026-12-30"
+    ]
+  },
+  {
+    "shipped_at": "2027-01-02T02:32:00.065Z",
+    "date_label": "Sat 2 Jan",
+    "headline": "a16z: AI Agents Will Own Management and Systems Integration Work in 2027",
+    "urls": [
+      "https://tokenpost.com/news/insights/85189"
+    ]
+  },
+  {
+    "shipped_at": "2027-01-02T02:32:00.065Z",
+    "date_label": "Sat 2 Jan",
+    "headline": "Anthropic Discloses 2.5-Year Leak of Claude Chat Titles to Fraud Vendor Sift",
+    "urls": [
+      "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "https://www.breitbart.com/tech/2027/01/01/ai-snoops-anthropic-admits-sending-sensitive-user-data-to-vendors-without-consent"
+    ]
+  },
+  {
+    "shipped_at": "2027-01-02T02:32:00.065Z",
+    "date_label": "Sat 2 Jan",
+    "headline": "OpenAI Posts $347K–$445K PM Role for ChatGPT Sites — Free Portfolio Sessions This Week",
+    "urls": [
+      "https://richcareers.substack.com/p/3-chatgpt-sites-portfolio-projects"
     ]
   }
 ]
